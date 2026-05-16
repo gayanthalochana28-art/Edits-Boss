@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edits Boss — Premium Video Editing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+ 
+ <!-- Favicon -->
+    <link rel="icon" href="logo.PNG" type="image/png">
+
+
+<!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="bg-canvas"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">EDITS<span>BOSS</span></a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#facebook">FB Followers</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Start Project</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div>
+    <div class="hero-eyebrow">Premium Video Editing Studio</div>
+    <h1 class="hero-title">
+      <span class="line">WE DON'T</span>
+      <span class="line">JUST EDIT.</span>
+      <span class="line">WE ELEVATE.</span>
+    </h1>
+    <p class="hero-sub">World-class video editing for creators, brands, and studios who refuse to settle for average. Your vision, perfected.</p>
+    <div class="hero-actions">
+      <a href="#services" class="btn-primary">
+        <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 4.5L9.5 7L5.5 9.5V4.5Z" fill="currentColor"/></svg>
+        View Our Work
+      </a>
+      <a href="#contact" class="btn-outline">Get a Quote →</a>
+    </div>
+    <div class="hero-scroll">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap">
+  <div class="marquee-inner" id="marquee">
+    <span class="marquee-item">Color Grading<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Motion Graphics<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Social Media Content<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Documentary Editing<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Brand Films<span class="marquee-dot"></span></span>
+    <span class="marquee-item">YouTube Automation<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Podcast Editing<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Reel Editing<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Color Grading<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Motion Graphics<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Social Media Content<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Documentary Editing<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Brand Films<span class="marquee-dot"></span></span>
+    <span class="marquee-item">YouTube Automation<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Podcast Editing<span class="marquee-dot"></span></span>
+    <span class="marquee-item">Reel Editing<span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- STATS -->
+<div id="stats">
+  <div class="stat-card reveal">
+    <div class="stat-num" data-target="2400">0</div>
+    <div class="stat-label">Videos Delivered</div>
+  </div>
+  <div class="stat-card reveal reveal-delay-1">
+    <div class="stat-num" data-target="98">0</div>
+    <div class="stat-label">Client Satisfaction %</div>
+  </div>
+  <div class="stat-card reveal reveal-delay-2">
+    <div class="stat-num" data-target="320">0</div>
+    <div class="stat-label">Happy Clients</div>
+  </div>
+  <div class="stat-card reveal reveal-delay-3">
+    <div class="stat-num" data-target="6">0</div>
+    <div class="stat-label">Years of Excellence</div>
+  </div>
+</div>
+
+<!-- CLIENTS -->
+<div class="clients-strip">
+  <span class="clients-label">Trusted by</span>
+  <div class="clients-logos">
+    <span class="client-logo">NETFLIX</span>
+    <span class="client-logo">ADIDAS</span>
+    <span class="client-logo">REDBULL</span>
+    <span class="client-logo">SPOTIFY</span>
+    <span class="client-logo">SAMSUNG</span>
+    <span class="client-logo">VICE</span>
+    <span class="client-logo">ESPN</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <div class="section-tag reveal">What We Do</div>
+    <h2 class="section-title reveal">OUR<br>SERVICES</h2>
+    <p class="section-sub reveal">Every frame meticulously crafted. Every cut intentional. Every project treated like it's our own.</p>
+
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">✂</div>
+        <h3 class="service-name">Video Editing</h3>
+        <p class="service-desc">From raw footage to polished final cut. We handle pacing, storytelling, and flow with cinematic precision.</p>
+        <div class="service-arrow">EXPLORE → </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">🎨</div>
+        <h3 class="service-name">Color Grading</h3>
+        <p class="service-desc">Hollywood-grade color science. Cinematic looks, consistent tones, and visual signatures that make your brand unmistakable.</p>
+        <div class="service-arrow">EXPLORE → </div>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">⚡</div>
+        <h3 class="service-name">Motion Graphics</h3>
+        <p class="service-desc">Animated titles, kinetic text, branded transitions, and motion design that brings static ideas to vivid life.</p>
+        <div class="service-arrow">EXPLORE → </div>
+      </div>
+      <div class="service-card reveal reveal-delay-3">
+        <div class="service-icon">📱</div>
+        <h3 class="service-name">Social Content</h3>
+        <p class="service-desc">Reels, TikToks, YouTube Shorts — content optimized for every platform, algorithm-ready and scroll-stopping.</p>
+        <div class="service-arrow">EXPLORE → </div>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">🎙</div>
+        <h3 class="service-name">Podcast Editing</h3>
+        <p class="service-desc">Clean audio mixing, dynamic captions, audiogram creation, and full-service video podcast production.</p>
+        <div class="service-arrow">EXPLORE → </div>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">🎬</div>
+        <h3 class="service-name">Brand Films</h3>
+        <p class="service-desc">Narrative storytelling for brands. We transform your message into compelling, emotional video experiences.</p>
+        <div class="service-arrow">EXPLORE → </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SHOWREEL -->
+<section style="position:relative;z-index:2;background:var(--bg2);padding:0 0 5rem">
+  <div style="max-width:1200px;margin:0 auto;padding:0 2rem">
+    <div class="showreel-wrap reveal">
+      <div class="showreel-inner">
+        <div class="play-circle">
+          <svg width="22" height="22" viewBox="0 0 22 22"><path d="M7 4L18 11L7 18V4Z"/></svg>
+        </div>
+        <span class="showreel-text">PLAY SHOWREEL 2024</span>
+      </div>
+      <div class="showreel-bar"></div>
+      <div class="showreel-controls">
+        <div class="ctrl-btn">▶</div>
+        <div class="ctrl-btn">⏸</div>
+        <div class="ctrl-btn">🔊</div>
+        <div class="ctrl-btn">⛶</div>
+        <span class="time-code">01:23 / 03:47</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="section-inner">
+    <div class="section-tag reveal">How It Works</div>
+    <h2 class="section-title reveal">OUR PROCESS</h2>
+    <div class="process-steps">
+      <div class="process-step reveal">
+        <div class="step-num">01</div>
+        <h3 class="step-title">Discovery Call</h3>
+        <p class="step-desc">We learn your brand, goals, audience, and vision. No assumptions, just clarity.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-1">
+        <div class="step-num">02</div>
+        <h3 class="step-title">Creative Brief</h3>
+        <p class="step-desc">A detailed roadmap covering style, pacing, references, and deliverable specs.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-2">
+        <div class="step-num">03</div>
+        <h3 class="step-title">We Edit</h3>
+        <p class="step-desc">Our team crafts your video with full focus — color, sound, motion, all dialed in.</p>
+      </div>
+      <div class="process-step reveal reveal-delay-3">
+        <div class="step-num">04</div>
+        <h3 class="step-title">Revise & Deliver</h3>
+        <p class="step-desc">Up to 3 rounds of revisions, then final export in every format you need.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-inner">
+    <div class="section-tag reveal">What Clients Say</div>
+    <h2 class="section-title reveal">THE RESULTS<br>SPEAK</h2>
+    <div class="testimonials-grid">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">Edits Boss completely transformed how our brand shows up online. Our engagement went up 340% after the first batch of reels they delivered. The quality is just unreal.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">JK</div>
+          <div class="author-info">
+            <div class="author-name">Jamie Keller</div>
+            <div class="author-role">Founder, Luma Fitness</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card featured reveal reveal-delay-1">
+        <div class="stars">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">We've worked with five editing studios over the years. Edits Boss is on another level. Fast turnaround, nails the brief every single time, and genuinely cares about the craft.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">SR</div>
+          <div class="author-info">
+            <div class="author-name">Sofia Ramos</div>
+            <div class="author-role">Creative Director, VICE Media</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal reveal-delay-2">
+        <div class="stars">★★★★★</div>
+        <div class="quote-mark">"</div>
+        <p class="testimonial-text">The color grading work alone is worth every penny. Our campaign videos now look like they had a $200k production budget. Clients are blown away every time.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">MT</div>
+          <div class="author-info">
+            <div class="author-name">Marcus Todd</div>
+            <div class="author-role">CMO, Horizon Brands</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- FACEBOOK FOLLOWERS -->
+<section id="facebook">
+  <div class="section-inner">
+    <div class="section-tag reveal">Social Media Marketing</div>
+    <h2 class="section-title reveal">FACEBOOK<br><span style="color:var(--gold)">FOLLOWERS</span></h2>
+    <p class="section-sub reveal">Grow your Facebook presence fast. Real followers, real reach — choose the package that fits your goals.</p>
+
+    <div style="margin-top:3.5rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem" class="reveal">
+
+      <!-- Followers packages -->
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:2px;overflow:hidden">
+        <div style="background:linear-gradient(135deg,#1877F2,#0a4db0);padding:1.25rem 2rem;display:flex;align-items:center;gap:.85rem">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          <div>
+            <div style="font-family:var(--display);font-size:1.4rem;letter-spacing:.08em;color:#fff">FOLLOWERS PACKAGES</div>
+            <div style="font-family:var(--mono);font-size:.65rem;color:rgba(255,255,255,.7);letter-spacing:.15em;text-transform:uppercase;margin-top:.1rem">📈 Grow Your Page</div>
+          </div>
+        </div>
+        <div style="padding:1.5rem 2rem;display:flex;flex-direction:column;gap:.6rem">
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">1K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.600/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">5K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.1200/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">10K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.1900/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">20K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.2700/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">30K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.3500/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">40K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.4300/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">50K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.5000/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg3);border:1px solid var(--border);border-radius:2px;transition:all .2s">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:600;font-size:.95rem">75K Followers</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.6500/=</span>
+          </div>
+          <div class="fb-pkg-item" style="display:flex;align-items:center;justify-content:space-between;padding:.75rem 1rem;background:var(--bg2);border:1px solid rgba(232,176,0,0.4);border-radius:2px;transition:all .2s;position:relative">
+            <span style="display:flex;align-items:center;gap:.6rem"><span style="color:#4ade80;font-size:1rem">✅</span><span style="font-weight:700;font-size:.95rem">100K Followers</span><span style="background:var(--gold);color:#000;font-family:var(--mono);font-size:.55rem;font-weight:700;padding:.15rem .5rem;border-radius:2px;letter-spacing:.1em">BEST VALUE</span></span>
+            <span style="font-family:var(--mono);font-size:.9rem;color:var(--gold);font-weight:700">Rs.7200/=</span>
+          </div>
+        </div>
+        <div style="padding:0 2rem 1.75rem">
+          <a href="#contact" class="btn-primary" style="width:100%;justify-content:center;display:flex">Order Now →</a>
+        </div>
+      </div>
+
+      <!-- Side: why + trust signals -->
+      <div style="display:flex;flex-direction:column;gap:1.5rem">
+
+        <div style="background:linear-gradient(135deg,rgba(24,119,242,0.12),var(--bg2));border:1px solid rgba(24,119,242,0.3);border-radius:2px;padding:2rem">
+          <div style="font-family:var(--display);font-size:1.4rem;letter-spacing:.06em;margin-bottom:1rem;color:#6fb3ff">WHY CHOOSE US?</div>
+          <div style="display:flex;flex-direction:column;gap:.85rem">
+            <div style="display:flex;gap:.75rem;align-items:flex-start"><span style="color:var(--gold);font-size:1.1rem;margin-top:.1rem">⚡</span><div><div style="font-weight:600;font-size:.9rem">Fast Delivery</div><div style="color:var(--muted);font-size:.82rem;line-height:1.6">Followers start rolling in within 24–48 hours of your order.</div></div></div>
+            <div style="display:flex;gap:.75rem;align-items:flex-start"><span style="color:var(--gold);font-size:1.1rem;margin-top:.1rem">🛡</span><div><div style="font-weight:600;font-size:.9rem">Safe & Secure</div><div style="color:var(--muted);font-size:.82rem;line-height:1.6">100% safe methods. No password required. No account risks.</div></div></div>
+            <div style="display:flex;gap:.75rem;align-items:flex-start"><span style="color:var(--gold);font-size:1.1rem;margin-top:.1rem">💯</span><div><div style="font-weight:600;font-size:.9rem">Real-Looking Profiles</div><div style="color:var(--muted);font-size:.82rem;line-height:1.6">High-quality accounts that strengthen your social proof.</div></div></div>
+            <div style="display:flex;gap:.75rem;align-items:flex-start"><span style="color:var(--gold);font-size:1.1rem;margin-top:.1rem">🔄</span><div><div style="font-weight:600;font-size:.9rem">Refill Guarantee</div><div style="color:var(--muted);font-size:.82rem;line-height:1.6">Drop in followers? We refill at no extra charge, guaranteed.</div></div></div>
+            <div style="display:flex;gap:.75rem;align-items:flex-start"><span style="color:var(--gold);font-size:1.1rem;margin-top:.1rem">🎧</span><div><div style="font-weight:600;font-size:.9rem">24/7 Support</div><div style="color:var(--muted);font-size:.82rem;line-height:1.6">Our team is always online to assist with your order.</div></div></div>
+          </div>
+        </div>
+
+        <div style="background:var(--bg2);border:1px solid var(--border);border-radius:2px;padding:2rem">
+          <div style="font-family:var(--display);font-size:1.3rem;letter-spacing:.06em;margin-bottom:1.25rem">HOW IT WORKS</div>
+          <div style="display:flex;flex-direction:column;gap:1rem">
+            <div style="display:flex;gap:1rem;align-items:center"><div style="width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--gold);font-size:1rem;flex-shrink:0">1</div><div style="font-size:.9rem;color:var(--muted)">Choose your package from the list</div></div>
+            <div style="display:flex;gap:1rem;align-items:center"><div style="width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--gold);font-size:1rem;flex-shrink:0">2</div><div style="font-size:.9rem;color:var(--muted)">Send us your Facebook page link</div></div>
+            <div style="display:flex;gap:1rem;align-items:center"><div style="width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--gold);font-size:1rem;flex-shrink:0">3</div><div style="font-size:.9rem;color:var(--muted)">Complete your payment securely</div></div>
+            <div style="display:flex;gap:1rem;align-items:center"><div style="width:36px;height:36px;border:1px solid var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--gold);font-size:1rem;flex-shrink:0">4</div><div style="font-size:.9rem;color:var(--muted)">Watch your followers grow within 24hrs</div></div>
+          </div>
+        </div>
+
+        <div style="background:linear-gradient(135deg,rgba(232,176,0,0.08),var(--bg2));border:1px solid rgba(232,176,0,0.3);border-radius:2px;padding:1.5rem 2rem;display:flex;gap:1.25rem;align-items:center">
+          <span style="font-size:2rem">📞</span>
+          <div>
+            <div style="font-weight:700;font-size:.95rem;margin-bottom:.2rem">Need a custom package?</div>
+            <div style="color:var(--muted);font-size:.85rem">Contact us for bulk orders above 100K or custom combinations.</div>
+            <a href="#contact" style="color:var(--gold);font-size:.8rem;font-family:var(--mono);text-decoration:none;letter-spacing:.08em;display:inline-block;margin-top:.5rem">CONTACT US →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+.fb-pkg-item:hover{border-color:rgba(24,119,242,0.5)!important;background:rgba(24,119,242,0.06)!important;transform:translateX(4px)}
+</style>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="section-inner">
+    <div class="section-tag reveal">FAQ</div>
+    <h2 class="section-title reveal">GOT<br>QUESTIONS?</h2>
+    <div class="faq-grid">
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How fast do you deliver videos? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Depending on your plan, we deliver within 3–5 business days per video. Our Agency clients get 24-hour turnaround on most projects. Rush delivery options are also available.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">What software do you use? <span class="faq-icon">+</span></div>
+          <div class="faq-a">We primarily work in Adobe Premiere Pro, DaVinci Resolve for color grading, and After Effects for motion graphics. We can also work in Final Cut Pro on request.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Do you work with international clients? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Absolutely. Our team is globally distributed and we work with clients across North America, Europe, Asia, and beyond. Time zones are never an issue for us.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">How do I send you my footage? <span class="faq-icon">+</span></div>
+          <div class="faq-a">We provide a dedicated Google Drive or Dropbox folder for each client. Large files over 50GB can be handled via WeTransfer or Frame.io, which we also use for video review and approvals.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">What if I'm not happy with the edit? <span class="faq-icon">+</span></div>
+          <div class="faq-a">We offer revision rounds on every plan (2–unlimited depending on tier). If after all revisions you're still not satisfied, we'll work with you until you are. Your satisfaction is non-negotiable.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)">Can I cancel my subscription anytime? <span class="faq-icon">+</span></div>
+          <div class="faq-a">Yes, cancel anytime with no penalties or lock-in periods. We earn your business every single month through the quality of our work, not through contracts.</div>
+        </div>
+      </div>
+      <div class="faq-cta reveal reveal-delay-1">
+        <h3>STILL HAVE QUESTIONS?</h3>
+        <p>Our team is happy to hop on a free 20-minute discovery call to understand your project and answer everything.</p>
+        <a href="#contact" class="btn-primary" style="align-self:center">Book a Free Call →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<div id="cta-banner">
+  <div class="cta-eyebrow">Ready to level up?</div>
+  <h2 class="cta-title">LET'S MAKE<br>SOMETHING<br>EPIC.</h2>
+  <p class="cta-sub">Join 320+ creators and brands who've already elevated their content with Edits Boss.</p>
+  <a href="#contact" class="btn-dark">Start Your Project Today →</a>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-tag reveal">Get In Touch</div>
+    <h2 class="section-title reveal">START YOUR<br>PROJECT</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p style="color:var(--muted);line-height:1.8;font-size:.95rem" class="reveal">Tell us about your project and we'll get back to you within 24 hours with a custom quote and creative ideas.</p>
+        <div class="contact-item reveal">
+          <div class="contact-icon">✉</div>
+          <div class="contact-detail">
+            <h4>Email</h4>
+            <p>hello@editsboss.com</p>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">💬</div>
+          <div class="contact-detail">
+            <h4>Response Time</h4>
+            <p>Within 24 hours, guaranteed</p>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">📍</div>
+          <div class="contact-detail">
+            <h4>Based in</h4>
+            <p>Los Angeles, CA — working globally</p>
+          </div>
+        </div>
+        <div class="contact-item reveal">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-detail">
+            <h4>Hours</h4>
+            <p>Mon–Fri, 9am–7pm PST</p>
+          </div>
+        </div>
+
+       <div class="contact-item reveal">
+          <div class="contact-icon">📞</div>
+          <div class="contact-detail">
+            <h4>Whatsapp</h4>
+            <p>0721383498</p>
+          </div>
+        </div>
+        
+      </div>
+      <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Alex">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Rivera">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" placeholder="alex@yourbrand.com">
+        </div>
+        <div class="form-group">
+          <label>Service Needed</label>
+          <select>
+            <option value="">Select a service...</option>
+            <option>Video Editing</option>
+            <option>Color Grading</option>
+            <option>Motion Graphics</option>
+            <option>Social Media Content</option>
+            <option>Podcast Editing</option>
+            <option>Brand Film</option>
+            <option>Full Package</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Monthly Budget</label>
+          <select>
+            <option value="">Select budget range...</option>
+            <option>Under Rs.5000</option>
+           
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell Us About Your Project</label>
+          <textarea placeholder="Describe your project, goals, and any specific requirements..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="logo">EDITS<span>BOSS</span></span>
+      <p>Premium video editing for creators and brands who want to stand out in a crowded world.</p>
+      <div class="footer-socials">
+        <a href="#" class="social-dot" style="text-decoration:none;color:var(--muted)">ig</a>
+        <a href="#" class="social-dot" style="text-decoration:none;color:var(--muted)">yt</a>
+        <a href="#" class="social-dot" style="text-decoration:none;color:var(--muted)">tk</a>
+        <a href="#" class="social-dot" style="text-decoration:none;color:var(--muted)">in</a>
+        <a href="#" class="social-dot" style="text-decoration:none;color:var(--muted)">x</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Video Editing</a></li>
+        <li><a href="#">Color Grading</a></li>
+        <li><a href="#">Motion Graphics</a></li>
+        <li><a href="#">Social Content</a></li>
+        <li><a href="#">Podcast Editing</a></li>
+        <li><a href="#">Brand Films</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Careers</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Press</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <ul>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">Terms of Service</a></li>
+        <li><a href="#">Refund Policy</a></li>
+        <li><a href="#">Cookie Policy</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Edits Boss. All rights reserved.</p>
+    <p>Crafted with obsession in Los Angeles, CA</p>
+  </div>
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
